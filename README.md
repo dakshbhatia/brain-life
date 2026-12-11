@@ -15,6 +15,13 @@ Hermes, OpenClaw and ChatGPT.
 Download the latest `BrainLife-<version>.dmg` from [Releases](https://github.com/dakshbhatia/brain-life/releases),
 open it, and drag Brain Life to Applications. Needs macOS 14 or later.
 
+Or with Homebrew:
+
+```sh
+brew trust --cask dakshbhatia/brain/brain-life
+brew install --cask dakshbhatia/brain/brain-life
+```
+
 Brain Life updates itself (**Settings › Check for Updates…**). Updates are signed, and it asks
 before installing one.
 
