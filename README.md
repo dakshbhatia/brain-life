@@ -23,9 +23,9 @@ brew install --cask dakshbhatia/brain/brain-life
 
 ## First run
 
-1. Open Brain Life and choose what it can read. Skip any source and return later in **Settings → Permissions…**.
-2. Open the brain in the menu bar. On macOS 26 or later, **Open Life** shows the graph. Search with **⌘K** or press **⌘Y** to explore a year, a month and a week.
-3. Choose **Ask Life…** and try “Calendar tomorrow”. A day lookup reads Calendar directly and shows the time zone, event times and source IDs. Other questions use Apple's on-device model on compatible Macs with macOS 26 or later and Apple Intelligence enabled.
+1. Open Brain Life from Applications and choose what it can read. Skip any source and return later in **Settings → Permissions…**.
+2. On macOS 26 or later, choose **Open Life** from the menu bar to see the graph. Press **⌘K**, type a name and use the arrow keys to preview matches. Press Return to open one. Press **⌘Y** to explore a year, a month and a week.
+3. In the Brain Life menu, choose **Ask Life…** and try “Calendar tomorrow”. Day lookups show event times and the time zone. Select an event to read it, then choose **Back to answer** to return to your place. Other questions use Apple's on-device model on compatible Macs with macOS 26 or later and Apple Intelligence enabled.
 
 ## Privacy
 
