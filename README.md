@@ -4,8 +4,7 @@ Your life, answerable by any AI app.
 
 Brain Life is a Mac menu-bar app. It reads what is already on your Mac (messages, calls, calendar,
 notes, mail, photos, browsing and more) into one private store, and gives your AI apps five
-read-only tools over MCP to ask it. It runs on your Mac. Nothing leaves unless you connect an app,
-and you choose what each app can read.
+read-only tools over MCP to ask it. It runs on your Mac.
 
 Works with Claude Desktop, Claude Code, Codex, Cursor, VS Code, Windsurf, Gemini CLI, Antigravity,
 Hermes, OpenClaw and ChatGPT.
@@ -22,7 +21,20 @@ brew trust --cask dakshbhatia/brain/brain-life
 brew install --cask dakshbhatia/brain/brain-life
 ```
 
-Brain Life updates itself (**Settings › Check for Updates…**). Updates are signed, and it asks
-before installing one.
+## First run
+
+1. Open Brain Life and choose what it can read. Skip any source and return later in **Settings → Permissions…**.
+2. Open the brain in the menu bar. On macOS 26 or later, **Open Life** shows the graph. Search with **⌘K** or press **⌘Y** to explore a year, a month and a week.
+3. Choose **Ask Life…** and try “Calendar tomorrow”. A day lookup reads Calendar directly and shows the time zone, event times and source IDs. Other questions use Apple's on-device model on compatible Macs with macOS 26 or later and Apple Intelligence enabled.
+
+## Privacy
+
+The local database, graph, search and calendar day lookups work without a model or an account on the hosted Brain API. Connecting an AI app is optional. By default a connected app can read full messages and other data. It may send results to its provider. Review recent reads in **Settings → What your apps read…** and disconnect an app under **Connect an AI app**.
+
+**Offline only** pauses remote access, iPhone transfers, network lookups and updates. It also blocks connected apps unless you explicitly mark them local. Brain Life cannot verify what a third-party app does with the data it reads.
+
+## Updates
+
+Brain Life checks for signed updates and asks before installing. To check manually, turn off **Offline only** and choose **Settings → Check for Updates…**.
 
 This repository hosts Brain Life's releases and its update feed.
